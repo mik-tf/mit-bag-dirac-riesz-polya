@@ -1,0 +1,5 @@
+disk K0=1620: (R1-W1)/k^1 <= -0.014795 for all k >= K0 (a=0.6, lambda=0.9, H=38)
+    smooth=-0.04163 w=-0.03902 log=0.00010 turning=0.01758 error=0.02690 osc=0.02128
+ball K0=3850: (R1-W1)/k^2 <= -0.015821 for all k >= K0 (a=0.6, lambda=0.9, H=38)
+    smooth=-0.05304 w=-0.04915 log=0.00001 turning=0.02548 error=0.03902 osc=0.02187
+CERTIFIED

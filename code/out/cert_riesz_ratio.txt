@@ -1,0 +1,4 @@
+disk order 0.5 k 1.794 proved roots below k (counted) 1 R/Weyl >= 1.042884958 PASS
+disk order 0.65 k 5.163 proved roots below k (counted) 7 R/Weyl >= 1.000272611 PASS
+disk order 0.653 k 5.1666 proved roots below k (counted) 7 R/Weyl >= 1.000009823 PASS
+ball order 0.5 k 24.66 proved roots below k (counted) 2154 R/Weyl >= 1.000029322 PASS

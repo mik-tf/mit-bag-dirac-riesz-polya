@@ -1,0 +1,33 @@
+{
+  "title": "Riesz means and counting functions of the massless MIT bag Dirac operator on the disk and the ball",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/mit-bag-dirac-riesz-polya",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For the massless Dirac operator with infinite mass boundary conditions on the unit disk, or with MIT bag boundary conditions on the unit ball, we prove that the first Riesz mean of the positive eigenvalues lies strictly below its Weyl term at every spectral level, and we prove two-term laws for this mean.</p><p>The corresponding inequality for the counting function fails: the count oscillates on both sides of the Weyl term at arbitrarily large levels. The smallest order from which the Riesz mean inequality holds lies in [0.653,1) for the disk and in [0.5,1) for the ball. The proofs use an estimate for one angular mode with explicit constants and a computation in outward-rounded interval arithmetic for bounded levels.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Dirac operator",
+    "MIT bag model",
+    "infinite mass boundary condition",
+    "Riesz means",
+    "Weyl law",
+    "Pólya inequality",
+    "Bessel functions",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

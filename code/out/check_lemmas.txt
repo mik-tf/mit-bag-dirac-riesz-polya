@@ -1,0 +1,14 @@
+Lemma B: min (r_1-kappa)^3/kappa = 6.4982 (need > 3.914)
+Lemma C: kappa=0.5: J_inf=-0.039185  bound=0.005074  ok=True
+Lemma C: kappa=1: J_inf=-0.033800  bound=-0.010726  ok=True
+Lemma C: kappa=1.5: J_inf=-0.031564  bound=-0.015992  ok=True
+Lemma C: kappa=2: J_inf=-0.030362  bound=-0.018626  ok=True
+Lemma C: kappa=3: J_inf=-0.029113  bound=-0.021259  ok=True
+Lemma C: kappa=5: J_inf=-0.028086  bound=-0.023366  ok=True
+Lemma C: kappa=10.5: J_inf=-0.027270  bound=-0.025021  ok=True
+Lemma C: kappa=30: J_inf=-0.026786  bound=-0.025999  ok=True
+smooth sums: |error|/bound: disk 0.502, ball 0.442 (need <= 1)
+disk K=100: coefficient -0.1929+0.1917j, square orbit prediction -0.1924+0.1924j; E/k^0.5 on [K,2K]: min -0.687 max 0.788
+disk K=200: coefficient -0.2724+0.2717j, square orbit prediction -0.2721+0.2721j; E/k^0.5 on [K,2K]: min -0.658 max 0.885
+ball K=60: coefficient 19.3722-18.9130j, square orbit prediction 19.0511-19.0511j; E/k^1.5 on [K,2K]: min -0.642 max 0.664
+ball K=120: coefficient 53.9682-53.7538j, square orbit prediction 53.8846-53.8846j; E/k^1.5 on [K,2K]: min -0.602 max 0.706

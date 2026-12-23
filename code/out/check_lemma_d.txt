@@ -1,0 +1,10 @@
+0.5 Jinf -0.039185 spread 2.1e-06 rat1 0.448 at 172.0000 rat2 0.285 at 4.6801
+1 Jinf -0.033800 spread 4.2e-06 rat1 0.448 at 182.1989 rat2 0.281 at 5.3960
+1.5 Jinf -0.031564 spread 6.2e-06 rat1 0.447 at 182.9957 rat2 0.277 at 6.0864
+2 Jinf -0.030362 spread 8.1e-06 rat1 0.447 at 175.9126 rat2 0.275 at 6.7578
+3 Jinf -0.029113 spread 1.2e-05 rat1 0.446 at 172.7676 rat2 0.271 at 8.0596
+5 Jinf -0.028086 spread 1.9e-05 rat1 0.445 at 188.4148 rat2 0.267 at 10.5559
+10.5 Jinf -0.027270 spread 3.5e-05 rat1 0.442 at 201.5840 rat2 0.262 at 17.0515
+30 Jinf -0.026786 spread 7.0e-05 rat1 0.433 at 243.1806 rat2 0.258 at 38.6534
+100.5 Jinf -0.026603 spread 9.1e-05 rat1 0.418 at 396.3727 rat2 0.255 at 112.9169
+400 Jinf -0.026545 spread 5.5e-05 rat1 0.405 at 1050.6665 rat2 0.254 at 419.2674

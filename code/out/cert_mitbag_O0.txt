@@ -1,0 +1,16 @@
+pi in [3.141592653589765, 3.141592653589820]
+disk witness k=9.41288: N=24 (8 modes), N-W0 in [1.849423, 1.849423]
+disk witness k=12.31594: N=36 (10 modes), N-W0 in [-1.920595, -1.920595]
+ball witness k=11.84879: N=248 (10 modes), N-W0 in [12.663323, 12.663323]
+ball witness k=12.90160: N=282 (10 modes), N-W0 in [-21.807386, -21.807386]
+disk table: K=260.00 distinct roots=16895 counted roots=16895 first=1.43469565
+disk table: R1<W1 on (0,K]; min (W1-R1)/k^1 >= 0.038543 near k=2.0000; for k>=100: >= 0.076226 near k=100.9950; max quotient width 9.5e-13
+disk grid [250.00,400.00] step 0.25: 601 points, R1<W1; min (W1-R1)/k^1 >= 0.011553 at k=270.75
+disk grid [400.00,1620.00] step 0.50: 2441 points, R1<W1; min (W1-R1)/k^1 >= 0.010030 at k=407.50
+ball table: K=600.00 distinct roots=89808 counted roots=30558688 first=2.04278694
+ball table: R1<W1 on (0,K]; min (W1-R1)/k^2 >= 0.044675 near k=2.4180; for k>=100: >= 0.100197 near k=100.3730; max quotient width 2.2e-12
+ball grid [590.00,900.00] step 0.25: 1241 points, R1<W1; min (W1-R1)/k^2 >= 0.007250 at k=596.75
+ball grid [900.00,2000.00] step 0.50: 2201 points, R1<W1; min (W1-R1)/k^2 >= 0.008985 at k=905.50
+ball grid [2000.00,3850.25] step 0.75: 2468 points, R1<W1; min (W1-R1)/k^2 >= 0.011726 at k=2003.00
+modes evaluated: disk 2660050, ball 11331234
+CERTIFIED: R1<W1 for 0<k<=1620 (disk) and 0<k<=3850 (ball)
