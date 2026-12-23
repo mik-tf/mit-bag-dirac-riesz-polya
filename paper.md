@@ -26,7 +26,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Dirac operator, MIT bag model, infinite mass boundary condition, Riesz means, Weyl law, Pólya inequality, Bessel functions, interval arithmetic.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25571375](https://doi.org/10.5281/zenodo.25571375). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -594,7 +594,7 @@ The programs are in the directory `code`, distributed with the source of this pa
 
 `bdb6f60883586ffc92942707b2acb785f8dc252f43740432ccba0f818ef59a6e`.
 
-The code and data are archived at https://github.com/mik-tf/mit-bag-dirac-riesz-polya; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/mit-bag-dirac-riesz-polya (DOI: 10.5281/zenodo.25571375).
 
 # Use of AI {#sec.ai .unnumbered}
 

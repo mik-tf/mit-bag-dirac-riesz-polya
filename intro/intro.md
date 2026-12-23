@@ -16,7 +16,7 @@ header_title: "Counting the notes of a quark bag"
 
 **Keywords.** Dirac operator, MIT bag model, counting function, Riesz means, Pólya conjecture, Bessel functions.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25571375](https://doi.org/10.5281/zenodo.25571375). CC BY 4.0.*
 
 # The objects, in words {#objects}
 
